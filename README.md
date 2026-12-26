@@ -9,7 +9,7 @@ Hi, I'm Grey. I specialise in Python, JavaScript, HTML, CSS, Lua and Java. I als
 <details>
   <summary>Technical Specifications</summary>
 
-### Main Laptop:
+### Laptop:
 [![Thinkpad T490](https://img.shields.io/badge/Thinkpad-T490-EE2624?style=plastic&logo=Thinkpad&logoColor=black)](https://www.lenovo.com/gb/en/p/laptops/thinkpad/thinkpadt/t490/22tp2tt4900)
 [![Windows 11](https://img.shields.io/badge/Windows_11-FFFFFF?style=plastic&logo=Windows&logoColor=blue)](https://en.wikipedia.org/wiki/Windows_11) 
 [![Intel Core i7-8665U](https://img.shields.io/badge/Intel_Core_i7-8665U-0071c5?style=plastic&logo=intel&logoColor=blue)](https://www.intel.com/content/www/us/en/products/sku/193563/intel-core-i78665u-processor-8m-cache-up-to-4-80-ghz/specifications.html)
